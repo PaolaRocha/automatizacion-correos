@@ -1,0 +1,12 @@
+From: usuario.finanzas@miempresa.example
+To: operaciones@miempresa.example
+Subject: Falla en el sistema de reportes - ticket INC-3302
+Date: Wed, 09 Dec 2026 09:15:00 -0600
+Message-ID: <179704803694.447.556899019495335042@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+El sistema de reportes marca error 500 al exportar a Excel desde esta ma=C3=
+=B1ana. Abr=C3=AD el ticket INC-3302. Es cr=C3=ADtico porque ma=C3=B1ana es c=
+ierre de mes.

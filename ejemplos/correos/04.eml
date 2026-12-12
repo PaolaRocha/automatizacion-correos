@@ -1,0 +1,26 @@
+From: ventas@cliente-delta.example
+To: operaciones@miempresa.example
+Subject: Solicitud de =?utf-8?q?cotizaci=C3=B3n?= urgente
+Date: Tue, 08 Dec 2026 14:15:00 -0600
+Message-ID: <179704803694.447.1730610535153154327@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5682546140867126013=="
+
+--===============5682546140867126013==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Buenas tardes, =C2=BFnos pueden enviar una cotizaci=C3=B3n para 40 unidades d=
+el modelo Z-10? Es urgente, la necesitamos hoy para presentar al comit=C3=A9.
+
+--===============5682546140867126013==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Buenas tardes, =C2=BFnos pueden enviar una cotizaci=C3=B3n par=
+a 40 unidades del modelo Z-10? Es urgente, la necesitamos hoy para presentar =
+al comit=C3=A9.</p></body></html>
+
+--===============5682546140867126013==--

@@ -1,0 +1,43 @@
+From: facturacion@proveedor-alfa.example
+To: operaciones@miempresa.example
+Subject: Factura F-20931 - Servicios de noviembre
+Date: Mon, 07 Dec 2026 08:15:00 -0600
+Message-ID: <179704803693.447.14141816593846893302@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1371432481556870342=="
+
+--===============1371432481556870342==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Estimado cliente:
+
+Adjuntamos la factura con folio F-20931 correspondiente a los servicios de no=
+viembre.
+RFC emisor: PAL010203AB1
+Total a pagar: $18,450.00 MXN
+Fecha l=C3=ADmite de pago: 15/12/2026.
+
+Saludos,
+Proveedor Alfa
+
+--===============1371432481556870342==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="F-20931.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqIDIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9iaiAzIDAgb2JqPDwvVHlw
+ZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgMjAwIDEwMF0+PmVuZG9iagp0cmFpbGVy
+PDwvUm9vdCAxIDAgUj4+CiUlRU9GCg==
+
+--===============1371432481556870342==
+Content-Type: application/xml
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="F-20931.xml"
+MIME-Version: 1.0
+
+PGNmZGk6Q29tcHJvYmFudGUgRm9saW89J0YtMjA5MzEnIFRvdGFsPScxODQ1MC4wMCcvPg==
+
+--===============1371432481556870342==--

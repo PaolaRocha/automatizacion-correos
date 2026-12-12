@@ -1,0 +1,29 @@
+From: rh@miempresa.example
+To: operaciones@miempresa.example
+Subject: Calendario de vacaciones de fin de =?utf-8?q?a=C3=B1o?=
+Date: Wed, 09 Dec 2026 12:15:00 -0600
+Message-ID: <179704803694.447.12423339253324208248@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3874067786566883630=="
+
+--===============3874067786566883630==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Compa=C3=B1eros:
+
+Les compartimos el calendario de vacaciones de diciembre. Por favor confirmen=
+ sus fechas antes del viernes.
+
+--===============3874067786566883630==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="calendario_vacaciones.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqIDIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9iaiAzIDAgb2JqPDwvVHlw
+ZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgMjAwIDEwMF0+PmVuZG9iagp0cmFpbGVy
+PDwvUm9vdCAxIDAgUj4+CiUlRU9GCg==
+
+--===============3874067786566883630==--

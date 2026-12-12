@@ -1,0 +1,30 @@
+From: compras@cliente-gamma.example
+To: operaciones@miempresa.example
+Subject: Orden de compra OC-7781 - 250 piezas
+Date: Tue, 08 Dec 2026 10:15:00 -0600
+Message-ID: <179704803694.447.11307816391423153830@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============9180824257440232030=="
+
+--===============9180824257440232030==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hola, buen día.
+
+Les envío la orden de compra OC-7781 por 250 piezas del modelo X-200.
+Necesitamos la entrega antes del 18 de diciembre.
+
+Gracias,
+Laura Méndez
+Compras - Cliente Gamma
+
+--===============9180824257440232030==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="OC-7781.csv"
+MIME-Version: 1.0
+
+bW9kZWxvLGNhbnRpZGFkLHByZWNpbwpYLTIwMCwyNTAsMTQ1LjAwCg==
+
+--===============9180824257440232030==--

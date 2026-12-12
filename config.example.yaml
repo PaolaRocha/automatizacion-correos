@@ -1,0 +1,80 @@
+# Copia este archivo como config.yaml y ajústalo a tu caso.
+
+fuente:
+  # carpeta: lee archivos .eml (modo demo/pruebas) | imap: lee tu buzón real
+  tipo: carpeta
+  carpeta: ejemplos/correos
+
+  # --- Sólo para tipo: imap ---
+  servidor: imap.gmail.com        # Outlook/Office 365: outlook.office365.com
+  puerto: 993
+  buzon: INBOX
+  ultimos_dias: 7                 # leer sólo los últimos N días
+  solo_no_leidos: false
+  maximo: 200
+  # Usuario y contraseña van en el archivo .env (ver .env.example), nunca aquí.
+
+categoria_por_defecto: Otros
+
+# Las reglas se evalúan en orden. La primera que coincide define la categoría;
+# los datos extraídos de todas las reglas que coinciden se acumulan.
+reglas:
+  - nombre: Facturas y CFDI
+    categoria: Facturación
+    prioridad: Media
+    si:
+      texto_contiene: [factura, cfdi, comprobante fiscal]
+    extraer:
+      folio: 'folio[:\s#]*([A-Z0-9-]{3,})'
+      monto: 'total[^$\d]{0,20}\$?\s?([\d,]+\.\d{2})'
+      rfc: '\b([A-ZÑ&]{3,4}\d{6}[A-Z0-9]{3})\b'
+
+  - nombre: Pagos vencidos
+    prioridad: Alta
+    si:
+      texto_contiene: [vencid, adeudo, último aviso, ultimo aviso]
+
+  - nombre: Pedidos de clientes
+    categoria: Ventas
+    prioridad: Media
+    si:
+      texto_contiene: [pedido, orden de compra, cotización, cotizacion]
+    extraer:
+      pedido: '(?:pedido|orden de compra|OC)[:\s#]*([A-Z0-9-]{3,})'
+      cantidad: '(\d+)\s*(?:piezas|unidades|pzas)'
+
+  - nombre: Soporte técnico
+    categoria: Soporte
+    prioridad: Media
+    si:
+      texto_contiene: [error, falla, no funciona, incidencia, ticket]
+    extraer:
+      ticket: 'ticket[:\s#]*([A-Z0-9-]+)'
+
+  - nombre: Urgente
+    prioridad: Alta
+    si:
+      texto_contiene: [urgente, inmediato, crítico, critico]
+
+  - nombre: Recursos Humanos
+    categoria: RR. HH.
+    si:
+      texto_contiene: [vacaciones, nómina, nomina, incapacidad, permiso]
+
+  - nombre: Boletines y publicidad
+    categoria: Boletines
+    prioridad: Baja
+    si:
+      texto_contiene: [newsletter, boletín, boletin, promoción, promocion, darse de baja, unsubscribe]
+
+informe:
+  titulo: Informe semanal de correos recibidos
+  area: Operaciones
+  organizacion: Mi Empresa S.A. de C.V.
+  autor: Proceso automático de lectura de correos
+
+salida:
+  carpeta: salida
+  nombre_informe: informe_correos_{fecha}
+  formatos: [html, docx, xlsx]
+  guardar_adjuntos: true

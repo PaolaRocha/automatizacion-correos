@@ -1,0 +1,28 @@
+From: facturacion@proveedor-epsilon.example
+To: operaciones@miempresa.example
+Subject: =?utf-8?q?Env=C3=ADo?= de CFDI folio E-118
+Date: Fri, 11 Dec 2026 08:15:00 -0600
+Message-ID: <179704803694.447.7910156611040289929@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3792663399499694017=="
+
+--===============3792663399499694017==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Adjuntamos el comprobante fiscal (CFDI) folio E-118.
+Total: $3,210.00
+RFC: PEP990101XY9
+
+--===============3792663399499694017==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="E-118.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqIDIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9iaiAzIDAgb2JqPDwvVHlw
+ZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgMjAwIDEwMF0+PmVuZG9iagp0cmFpbGVy
+PDwvUm9vdCAxIDAgUj4+CiUlRU9GCg==
+
+--===============3792663399499694017==--

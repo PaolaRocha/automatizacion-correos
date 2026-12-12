@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ inf.titulo }}</title>
+<style>
+  :root { --azul:#1f4e79; --azul2:#2e75b6; --gris:#595959; --claro:#eaf1f8; --borde:#d9e2ec; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Calibri, Arial, sans-serif; color:#222; margin:0; background:#f4f6f9; line-height:1.5; }
+  .hoja { max-width: 960px; margin: 32px auto; background:#fff; padding: 48px 56px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .portada { border-left: 6px solid var(--azul); padding-left: 20px; margin-bottom: 32px; }
+  .org { text-transform: uppercase; letter-spacing: .08em; color: var(--gris); font-size: 12px; }
+  h1 { color: var(--azul); font-size: 30px; margin: 4px 0 12px; }
+  .meta { display:flex; flex-wrap: wrap; gap: 6px 28px; font-size: 14px; color: var(--gris); }
+  .meta b { color:#222; }
+  h2 { color: var(--azul); border-bottom: 2px solid var(--borde); padding-bottom: 4px; margin-top: 36px; font-size: 20px; }
+  h3 { color: var(--azul2); font-size: 16px; }
+  .kpis { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+  .kpi { background: var(--claro); border-radius: 6px; padding: 14px 16px; }
+  .kpi .v { font-size: 26px; font-weight: 700; color: var(--azul); }
+  .kpi .n { font-size: 13px; font-weight: 600; }
+  .kpi .d { font-size: 12px; color: var(--gris); }
+  table { width:100%; border-collapse: collapse; font-size: 13px; margin: 12px 0 20px; }
+  th { background: var(--azul); color:#fff; text-align:left; padding: 7px 9px; font-weight: 600; }
+  td { padding: 6px 9px; border-bottom: 1px solid var(--borde); vertical-align: top; }
+  tr:nth-child(even) td { background: #f7fafd; }
+  img.grafica { max-width: 100%; display:block; margin: 8px auto 16px; }
+  .resumen { font-size: 15px; }
+  footer { margin-top: 40px; font-size: 11px; color: var(--gris); border-top: 1px solid var(--borde); padding-top: 8px; }
+  @media print { body { background:#fff; } .hoja { box-shadow:none; margin:0; padding: 0; } h2 { break-after: avoid; } table { break-inside: auto; } }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <header class="portada">
+    {% if inf.organizacion %}<div class="org">{{ inf.organizacion }}</div>{% endif %}
+    <h1>{{ inf.titulo }}</h1>
+    <div class="meta">
+      {% if inf.area %}<span><b>Área:</b> {{ inf.area }}</span>{% endif %}
+      {% if inf.periodo %}<span><b>Periodo:</b> {{ inf.periodo }}</span>{% endif %}
+      {% if inf.autor %}<span><b>Elaboró:</b> {{ inf.autor }}</span>{% endif %}
+      <span><b>Emisión:</b> {{ inf.fecha.strftime('%d/%m/%Y %H:%M') }}</span>
+    </div>
+  </header>
+
+  {% if inf.resumen %}
+  <h2>Resumen ejecutivo</h2>
+  <p class="resumen">{{ inf.resumen }}</p>
+  {% endif %}
+
+  {% if inf.indicadores %}
+  <h2>Indicadores clave</h2>
+  <div class="kpis">
+    {% for i in inf.indicadores %}
+    <div class="kpi"><div class="v">{{ i.valor }}</div><div class="n">{{ i.nombre }}</div><div class="d">{{ i.detalle }}</div></div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% macro seccion(s, nivel='h2') %}
+    <{{ nivel }}>{{ s.titulo }}</{{ nivel }}>
+    {% for p in s.texto.split('\n\n') if p.strip() %}<p>{{ p }}</p>{% endfor %}
+    {% if s.vinetas %}<ul>{% for v in s.vinetas %}<li>{{ v }}</li>{% endfor %}</ul>{% endif %}
+    {% if s.grafica %}<img class="grafica" alt="{{ s.grafica.titulo }}" src="{{ s.grafica.data_uri() }}">{% endif %}
+    {% if s.tabla %}
+    <table>
+      <thead><tr>{% for c in s.tabla.columnas %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>{% for f in s.tabla.filas %}<tr>{% for v in f %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+    </table>
+    {% endif %}
+  {% endmacro %}
+
+  {% for s in inf.secciones %}{{ seccion(s) }}{% endfor %}
+
+  {% if inf.conclusiones %}
+  <h2>Conclusiones y recomendaciones</h2>
+  <ol>{% for c in inf.conclusiones %}<li>{{ c }}</li>{% endfor %}</ol>
+  {% endif %}
+
+  {% if inf.anexos %}
+  <h2>Anexos</h2>
+  {% for s in inf.anexos %}{{ seccion(s, 'h3') }}{% endfor %}
+  {% endif %}
+
+  <footer>{{ inf.titulo }} · {{ inf.area }} · Documento generado automáticamente</footer>
+</div>
+</body>
+</html>
