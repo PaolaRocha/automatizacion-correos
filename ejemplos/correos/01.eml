@@ -2,11 +2,11 @@ From: facturacion@proveedor-alfa.example
 To: operaciones@miempresa.example
 Subject: Factura F-20931 - Servicios de noviembre
 Date: Mon, 07 Dec 2026 08:15:00 -0600
-Message-ID: <179704803693.447.14141816593846893302@example.com>
+Message-ID: <179704894716.455.12675629841991233158@example.com>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============1371432481556870342=="
+Content-Type: multipart/mixed; boundary="===============5317806336255225286=="
 
---===============1371432481556870342==
+--===============5317806336255225286==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: quoted-printable
 
@@ -21,7 +21,7 @@ Fecha l=C3=ADmite de pago: 15/12/2026.
 Saludos,
 Proveedor Alfa
 
---===============1371432481556870342==
+--===============5317806336255225286==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="F-20931.pdf"
@@ -32,12 +32,29 @@ Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9iaiAzIDAgb2JqPDwvVHlw
 ZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgMjAwIDEwMF0+PmVuZG9iagp0cmFpbGVy
 PDwvUm9vdCAxIDAgUj4+CiUlRU9GCg==
 
---===============1371432481556870342==
+--===============5317806336255225286==
 Content-Type: application/xml
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="F-20931.xml"
 MIME-Version: 1.0
 
-PGNmZGk6Q29tcHJvYmFudGUgRm9saW89J0YtMjA5MzEnIFRvdGFsPScxODQ1MC4wMCcvPg==
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPGNmZGk6Q29tcHJvYmFudGUg
+eG1sbnM6Y2ZkaT0iaHR0cDovL3d3dy5zYXQuZ29iLm14L2NmZC80IiB4bWxuczp0ZmQ9Imh0dHA6
+Ly93d3cuc2F0LmdvYi5teC9UaW1icmVGaXNjYWxEaWdpdGFsIiBWZXJzaW9uPSI0LjAiIFNlcmll
+PSJGIiBGb2xpbz0iMjA5MzEiIEZlY2hhPSIyMDI2LTEyLTA3VDA4OjAwOjAwIiBTdWJUb3RhbD0i
+MTU5MDUuMTciIFRvdGFsPSIxODQ1MC4wMCIgTW9uZWRhPSJNWE4iIFRpcG9EZUNvbXByb2JhbnRl
+PSJJIiBFeHBvcnRhY2lvbj0iMDEiIEx1Z2FyRXhwZWRpY2lvbj0iNjQwMDAiPgogIDxjZmRpOkVt
+aXNvciBSZmM9IlBBTDAxMDIwM0FCMSIgTm9tYnJlPSJQUk9WRUVET1IgQUxGQSBTQSBERSBDViIg
+UmVnaW1lbkZpc2NhbD0iNjAxIi8+CiAgPGNmZGk6UmVjZXB0b3IgUmZjPSJNRU0xNTAxMDFBQUEi
+IE5vbWJyZT0iTUkgRU1QUkVTQSIgVXNvQ0ZEST0iRzAzIiBEb21pY2lsaW9GaXNjYWxSZWNlcHRv
+cj0iNjQwMDAiIFJlZ2ltZW5GaXNjYWxSZWNlcHRvcj0iNjAxIi8+CiAgPGNmZGk6Q29uY2VwdG9z
+PjxjZmRpOkNvbmNlcHRvIENsYXZlUHJvZFNlcnY9IjgxMTExNTAwIiBDYW50aWRhZD0iMSIgQ2xh
+dmVVbmlkYWQ9IkU0OCIgRGVzY3JpcGNpb249IlNlcnZpY2lvcyIgVmFsb3JVbml0YXJpbz0iMTU5
+MDUuMTciIEltcG9ydGU9IjE1OTA1LjE3IiBPYmpldG9JbXA9IjAyIi8+PC9jZmRpOkNvbmNlcHRv
+cz4KICA8Y2ZkaTpDb21wbGVtZW50bz48dGZkOlRpbWJyZUZpc2NhbERpZ2l0YWwgVmVyc2lvbj0i
+MS4xIiBVVUlEPSI2RjFDMkE5RS0zQjRELTRFNUYtOEE3Qi0xQzJEM0U0RjVBNkIiIEZlY2hhVGlt
+YnJhZG89IjIwMjYtMTItMDdUMDg6MDA6MDAiIFJmY1Byb3ZDZXJ0aWY9IkFBQTAxMDEwMUFBQSIg
+Tm9DZXJ0aWZpY2Fkb1NBVD0iMDAwMDEwMDAwMDA1MDAwMDAwMDAiLz48L2NmZGk6Q29tcGxlbWVu
+dG8+CjwvY2ZkaTpDb21wcm9iYW50ZT4=
 
---===============1371432481556870342==--
+--===============5317806336255225286==--

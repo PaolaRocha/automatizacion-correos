@@ -7,10 +7,12 @@ name = "lector-correos"
 version = "1.0.0"
 description = "Automatización de lectura de correos (IMAP/.eml), clasificación por reglas y plantilla estándar de informes (HTML, Word, Excel)."
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.10"
 authors = [{ name = "Paola Rocha" }]
 dependencies = [
   "beautifulsoup4>=4.12",
+  "defusedxml>=0.7",
   "jinja2>=3.1",
   "matplotlib>=3.8",
   "openpyxl>=3.1",

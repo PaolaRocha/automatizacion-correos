@@ -2,11 +2,11 @@ From: facturacion@proveedor-epsilon.example
 To: operaciones@miempresa.example
 Subject: =?utf-8?q?Env=C3=ADo?= de CFDI folio E-118
 Date: Fri, 11 Dec 2026 08:15:00 -0600
-Message-ID: <179704803694.447.7910156611040289929@example.com>
+Message-ID: <179704894717.455.11369336904803455352@example.com>
 MIME-Version: 1.0
-Content-Type: multipart/mixed; boundary="===============3792663399499694017=="
+Content-Type: multipart/mixed; boundary="===============7749737601316378538=="
 
---===============3792663399499694017==
+--===============7749737601316378538==
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
@@ -14,7 +14,7 @@ Adjuntamos el comprobante fiscal (CFDI) folio E-118.
 Total: $3,210.00
 RFC: PEP990101XY9
 
---===============3792663399499694017==
+--===============7749737601316378538==
 Content-Type: application/pdf
 Content-Transfer-Encoding: base64
 Content-Disposition: attachment; filename="E-118.pdf"
@@ -25,4 +25,29 @@ Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9iaiAzIDAgb2JqPDwvVHlw
 ZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgMjAwIDEwMF0+PmVuZG9iagp0cmFpbGVy
 PDwvUm9vdCAxIDAgUj4+CiUlRU9GCg==
 
---===============3792663399499694017==--
+--===============7749737601316378538==
+Content-Type: text/xml
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="E-118.xml"
+MIME-Version: 1.0
+
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPGNmZGk6Q29tcHJvYmFudGUg
+eG1sbnM6Y2ZkaT0iaHR0cDovL3d3dy5zYXQuZ29iLm14L2NmZC80IiB4bWxuczp0ZmQ9Imh0dHA6
+Ly93d3cuc2F0LmdvYi5teC9UaW1icmVGaXNjYWxEaWdpdGFsIiBWZXJzaW9uPSI0LjAiIFNlcmll
+PSJFIiBGb2xpbz0iMTE4IiBGZWNoYT0iMjAyNi0xMi0xMVQwNzozMDowMCIgU3ViVG90YWw9IjI3
+NjcuMjQiIFRvdGFsPSIzMjEwLjAwIiBNb25lZGE9Ik1YTiIgVGlwb0RlQ29tcHJvYmFudGU9Ikki
+IEV4cG9ydGFjaW9uPSIwMSIgTHVnYXJFeHBlZGljaW9uPSI2NDAwMCI+CiAgPGNmZGk6RW1pc29y
+IFJmYz0iUEVQOTkwMTAxWFk5IiBOb21icmU9IlBST1ZFRURPUiBFUFNJTE9OIFNDIiBSZWdpbWVu
+RmlzY2FsPSI2MDEiLz4KICA8Y2ZkaTpSZWNlcHRvciBSZmM9Ik1FTTE1MDEwMUFBQSIgTm9tYnJl
+PSJNSSBFTVBSRVNBIiBVc29DRkRJPSJHMDMiIERvbWljaWxpb0Zpc2NhbFJlY2VwdG9yPSI2NDAw
+MCIgUmVnaW1lbkZpc2NhbFJlY2VwdG9yPSI2MDEiLz4KICA8Y2ZkaTpDb25jZXB0b3M+PGNmZGk6
+Q29uY2VwdG8gQ2xhdmVQcm9kU2Vydj0iODExMTE1MDAiIENhbnRpZGFkPSIxIiBDbGF2ZVVuaWRh
+ZD0iRTQ4IiBEZXNjcmlwY2lvbj0iU2VydmljaW9zIiBWYWxvclVuaXRhcmlvPSIyNzY3LjI0IiBJ
+bXBvcnRlPSIyNzY3LjI0IiBPYmpldG9JbXA9IjAyIi8+PC9jZmRpOkNvbmNlcHRvcz4KICA8Y2Zk
+aTpDb21wbGVtZW50bz48dGZkOlRpbWJyZUZpc2NhbERpZ2l0YWwgVmVyc2lvbj0iMS4xIiBVVUlE
+PSJBMUIyQzNENC1FNUY2LTRBN0ItOEM5RC0wRTFGMkEzQjRDNUQiIEZlY2hhVGltYnJhZG89IjIw
+MjYtMTItMTFUMDc6MzA6MDAiIFJmY1Byb3ZDZXJ0aWY9IkFBQTAxMDEwMUFBQSIgTm9DZXJ0aWZp
+Y2Fkb1NBVD0iMDAwMDEwMDAwMDA1MDAwMDAwMDAiLz48L2NmZGk6Q29tcGxlbWVudG8+CjwvY2Zk
+aTpDb21wcm9iYW50ZT4=
+
+--===============7749737601316378538==--

@@ -11,10 +11,10 @@ from .reglas import ORDEN_PRIORIDAD
 
 
 def _periodo(correos: list[Correo]) -> str:
-    fechas = sorted(c.fecha for c in correos if c.fecha)
-    if not fechas:
+    con_fecha = sorted((c for c in correos if c.fecha), key=lambda c: c.marca_tiempo)
+    if not con_fecha:
         return ""
-    return f"{fechas[0]:%d/%m/%Y} – {fechas[-1]:%d/%m/%Y}"
+    return f"{con_fecha[0].fecha:%d/%m/%Y} – {con_fecha[-1].fecha:%d/%m/%Y}"
 
 
 def _monto(texto: str) -> float:
@@ -75,7 +75,7 @@ def construir_informe(correos: list[Correo], meta: dict | None = None) -> Inform
             tabla=Tabla(["Fecha", "Remitente", "Asunto", "Categoría", "Datos extraídos"],
                         [[f"{c.fecha:%d/%m %H:%M}" if c.fecha else "", c.remitente, c.asunto, c.categoria,
                           "; ".join(f"{k}: {v}" for k, v in c.datos.items())]
-                         for c in sorted(altas, key=lambda c: c.fecha or datetime.min)]),
+                         for c in sorted(altas, key=lambda c: c.marca_tiempo)]),
         ))
 
     extraidos = [c for c in correos if c.datos]
@@ -86,6 +86,18 @@ def construir_informe(correos: list[Correo], meta: dict | None = None) -> Inform
             texto="Valores identificados en el asunto o cuerpo mediante expresiones regulares.",
             tabla=Tabla(["Asunto"] + [c.upper() if len(c) <= 3 else c.capitalize() for c in campos],
                         [[c.asunto] + [c.datos.get(k, "") for k in campos] for c in extraidos]),
+        ))
+
+    facturas = [f for c in correos for f in c.facturas]
+    if facturas:
+        total_cfdi = sum(_monto(f["total"]) for f in facturas)
+        inf.secciones.append(Seccion(
+            "Facturas electrónicas (CFDI)",
+            texto=(f"Datos leídos directamente de {len(facturas)} archivos XML adjuntos. "
+                   f"Suman ${total_cfdi:,.2f}. Estos valores son exactos y sustituyen a los extraídos del texto del correo."),
+            tabla=Tabla(["Emisor", "RFC emisor", "Folio", "Fecha", "Tipo", "Total", "Moneda", "UUID"],
+                        [[f["emisor"], f["rfc_emisor"], f"{f['serie']}-{f['folio']}".strip("-"), f["fecha"][:10],
+                          f["tipo"], f"${_monto(f['total']):,.2f}", f["moneda"], f["uuid"]] for f in facturas]),
         ))
 
     inf.secciones.append(Seccion(
@@ -109,7 +121,6 @@ def construir_informe(correos: list[Correo], meta: dict | None = None) -> Inform
         tabla=Tabla(["Fecha", "Remitente", "Asunto", "Categoría", "Prioridad", "Adjuntos", "Reglas"],
                     [[f"{c.fecha:%d/%m/%Y %H:%M}" if c.fecha else "", c.remitente, c.asunto, c.categoria,
                       c.prioridad, ", ".join(a.nombre for a in c.adjuntos), ", ".join(c.reglas_aplicadas)]
-                     for c in sorted(correos, key=lambda c: (ORDEN_PRIORIDAD.get(c.prioridad, 9),
-                                                              c.fecha or datetime.min))]),
+                     for c in sorted(correos, key=lambda c: (ORDEN_PRIORIDAD.get(c.prioridad, 9), c.marca_tiempo))]),
     ))
     return inf

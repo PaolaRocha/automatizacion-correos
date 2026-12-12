@@ -41,8 +41,11 @@ def parsear_bytes(datos: bytes, id_correo: str | None = None) -> Correo:
         fecha = None
     remitente = getaddresses([msg.get("From", "")])
     destinatarios = [d for _, d in getaddresses(msg.get_all("To", []) + msg.get_all("Cc", []))]
+    huella = hashlib.sha256(datos).hexdigest()[:16]
+    message_id = str(msg.get("Message-ID", "")).strip() or f"sha256:{huella}"
     return Correo(
-        id=id_correo or msg.get("Message-ID") or hashlib.md5(datos).hexdigest()[:12],
+        id=id_correo or huella,
+        message_id=message_id,
         remitente=remitente[0][1] if remitente else "",
         destinatarios=destinatarios,
         asunto=str(msg.get("Subject", "(sin asunto)")),

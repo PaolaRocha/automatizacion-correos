@@ -78,3 +78,8 @@ salida:
   nombre_informe: informe_correos_{fecha}
   formatos: [html, docx, xlsx]
   guardar_adjuntos: true
+  tamano_maximo_adjunto_mb: 25    # adjuntos más grandes no se guardan
+  # Registro local de correos ya procesados (dentro de la carpeta de salida).
+  # Evita contar dos veces el mismo correo si el proceso se ejecuta cada día.
+  # Usa --reprocesar para ignorarlo una vez; el modo --demo no lo usa.
+  registro: registro.sqlite
